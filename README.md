@@ -52,10 +52,20 @@ Both components are integrated in the main app and showcased in Storybook.
 ### Storybook
 ![Storybook Screenshot](./screenshots/storybook.png)
 
-✅ Tech Stack
+✅ Tech Stack:
 
 React + Vite + TypeScript
-
 TailwindCSS
-
 Storybook
+
+## 🚀 Live Preview
+
+You can view the deployed Storybook for this project here:  
+👉 [View Storybook Preview](https://68a19a63ebd244443f9b3c67-zzxfktftqu.chromatic.com/)
+
+---
+
+## 📂 Repository
+
+All source code is available in this GitHub repository:  
+👉 [frontend-assignment](https://github.com/Rishitha-Vadde/frontend-assignment)
